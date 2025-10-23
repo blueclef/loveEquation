@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Chaos Explorer: Romeo and Juliet's Love Equation",
+  "description": "An interactive web application to visualize and explore the chaotic dynamics of a modified Romeo and Juliet differential equation. Adjust parameters to see how their love story unfolds, from stable points to beautiful chaotic attractors.",
+  "requestFramePermissions": []
+}
